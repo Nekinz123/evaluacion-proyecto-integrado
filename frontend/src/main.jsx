@@ -2,7 +2,7 @@ import React, { useEffect, useState } from 'react'
 import { createRoot } from 'react-dom/client'
 import './styles.css'
 
-const API_URL = 'http://127.0.0.1:8000/api'
+const API_URL = `${import.meta.env.VITE_API_URL}/api`;
 
 async function apiFetch(path, options = {}, token = null) {
   const headers = { ...(options.headers || {}) }

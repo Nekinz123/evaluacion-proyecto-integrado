@@ -18,6 +18,7 @@ class Usuario(models.Model):
         self.contrasenia = make_password(contrasenia)
 
     def check_password(self, contrasenia):
+        print(f"CONTRASEÑA: {contrasenia} - CIFRADO: {self.contrasenia}")
         return check_password(contrasenia, self.contrasenia)
 
     def __str__(self):
