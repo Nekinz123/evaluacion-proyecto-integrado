@@ -1,6 +1,11 @@
 from rest_framework.routers import DefaultRouter
-from nuamApp.viewsets import UsuarioViewSet, CalificacionViewSet, DeclaracionViewset
-from nuamApp.views import login, logout, me, bulk_data_import
+from nuamApp.viewsets import (
+    AuditoriaViewSet,
+    CalificacionViewSet,
+    DeclaracionViewset,
+    UsuarioViewSet,
+)
+from nuamApp.views import bulk_data_import, health, login, logout, me, registro
 from django.urls import path
 
 router = DefaultRouter()
@@ -23,11 +28,19 @@ router.register(
     "declaraciones-juradas"
 )
 
+router.register(
+    "auditoria",
+    AuditoriaViewSet,
+    "auditoria"
+)
+
 urlpatterns = router.urls
 
 urlpatterns += [
     path("login/", login),
+    path("registro/", registro),
     path("logout/", logout),
     path("me/", me),
-    path("carga/", bulk_data_import)
+    path("carga/", bulk_data_import),
+    path("health/", health),
 ]
