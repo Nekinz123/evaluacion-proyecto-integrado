@@ -130,6 +130,10 @@ tbody tr:hover { background: #fafafa; }
 .login-subtitle { text-align: center; color: #6b7280; font-size: 13px; margin: 7px 0 27px; }
 .form-stack { display: flex; flex-direction: column; gap: 16px; }
 .form-error { background: #fef2f2; color: #b91c1c; border: 1px solid #fecaca; border-radius: 7px; padding: 10px 12px; font-size: 13px; }
+.info-text { margin: 0; color: #6b7280; font-size: 12px; font-weight: 500; }
+.login-note { text-align: center; margin-top: -4px; }
+code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 11px; word-break: break-word; }
+.audit-filter { grid-template-columns: 1fr 1.2fr 0.8fr 0.8fr auto; }
 
 .modal-backdrop { position: fixed; inset: 0; background: rgba(15, 23, 42, .45); display: grid; place-items: center; padding: 20px; z-index: 30; }
 .modal { width: 100%; max-width: 500px; background: white; border-radius: 10px; box-shadow: 0 25px 70px rgba(0, 0, 0, .2); padding: 23px; }
@@ -147,7 +151,7 @@ tbody tr:hover { background: #fafafa; }
 @media (max-width: 850px) {
   .sidebar { width: 180px; }
   .content { padding: 22px; }
-  .filter-grid, .declaration-filter { grid-template-columns: 1fr 1fr; }
+  .filter-grid, .declaration-filter, .audit-filter { grid-template-columns: 1fr 1fr; }
   .filter-actions { grid-column: 1 / -1; }
 }
 
@@ -160,7 +164,7 @@ tbody tr:hover { background: #fafafa; }
   .nav-button { width: auto; white-space: nowrap; margin: 0; }
   .content { padding: 18px 14px; }
   .page-header { flex-direction: column; }
-  .filter-grid, .declaration-filter, .two-columns { grid-template-columns: 1fr; }
+  .filter-grid, .declaration-filter, .audit-filter, .two-columns { grid-template-columns: 1fr; }
   .filter-actions { grid-column: auto; }
   .upload-panel form { flex-direction: column; }
   .file-input { width: 100%; min-width: 0; }
